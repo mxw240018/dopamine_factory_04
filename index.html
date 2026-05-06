@@ -1,16 +1,83 @@
 <!doctype html>
 <html lang="en">
 <head>
-	<meta charset="utf-8">
-	<title>Website Template</title>
-	<link rel="stylesheet" href="./assets/css/styles.css">
+    <meta charset="utf-8">
+    <title>the dopamine factory</title>
+    <link rel="stylesheet" href="./assets/css/styles.css">
 </head>
+
 <body>
 
-	<h1>Website Template</h1>
-	<p>Fork and use this template repo (a.k.a. "boilerplate") for any web project</p>
-	<img src="assets/img/cat.jpg" alt="">
+    <!-- ui-batteries -->
+    <div id="ui">
+        <div id="battery-container">
+            <div class="battery">
+                <label>Dopamine</label>
+                <div class="battery-bar">
+                    <div id="dopamine-fill" class="battery-fill"></div>
+                </div>
+                <div id="dopamine-number" class="battery-number">50%</div>
+            </div>
 
-	<script src="./assets/js/main.js"></script>
+            <div class="battery">
+                <label>Energy</label>
+                <div class="battery-bar">
+                    <div id="energy-fill" class="battery-fill"></div>
+                </div>
+                <div id="energy-number" class="battery-number">50%</div>
+            </div>
+        </div>
+    </div>
+
+    <!-- factory-machine -->
+    <div id="factory-machine">
+
+        <!-- dropper -->
+        <div id="dropper">
+            <div class="dropper-head"></div>
+            <div class="dropper-neck"></div>
+            <div class="dropper-nozzle"></div>
+        </div>
+
+        <!-- machine-top -->
+        <div class="machine-top">
+            <div class="light red"></div>
+            <div class="light yellow"></div>
+            <div class="light green"></div>
+        </div>
+
+        <!-- machine-body -->
+        <div class="machine-body">
+            <div class="pipe left"></div>
+
+            <div class="belt-container">
+                <div class="belt"></div>
+            </div>
+
+            <div class="pipe right"></div>
+        </div>
+
+        <!-- machine-bottom -->
+        <div class="machine-bottom"></div>
+    </div>
+
+    <!-- consume-bin -->
+    <div id="consume-bin">Consume</div>
+
+   
+
+    <!-- burnout-overlay -->
+    <div id="burnout-overlay"></div>
+
+    
+
+    <script src="./assets/js/main.js"></script>
+
+	   <!-- custom-cursor -->
+    <div id="cursor">
+    <div id="cursor-ball"></div>
+    <div id="cursor-marker"></div>
+</div>
+
 </body>
 </html>
