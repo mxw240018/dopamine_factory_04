@@ -58,27 +58,27 @@ function updateVisualState() {
 // products
 const products = [
     { label: "🩷 Blanket", dopamine: 30, energy: 30 },
-    { label: "🍪 Cookie", dopamine: 10, energy: 0 },
-    { label: "🎂 Cake", dopamine: 12, energy: -2 },
-    { label: "📚 Books", dopamine: 8, energy: -6 },
+    { label: "🍪 Cookie", dopamine: 10, energy: -2 },
+    { label: "🎂 Cake", dopamine: 10, energy: -2 },
+    { label: "📚 Books", dopamine: 10, energy: -6 },
     { label: "🎮 Game", dopamine: 30, energy: -10 },
     { label: "🧴 Water", dopamine: 10, energy: 12 },
-    { label: "👟 Shoe", dopamine: 16, energy: -8 },
+    { label: "👟 Shoe", dopamine: 16, energy: -16 },
     { label: "🍓 Strawberry", dopamine: 6, energy: 8 },
-    { label: "💊 Meds", dopamine: 4, energy: 10 },
-    { label: "📱 Phone", dopamine: 9, energy: -8 },
+    { label: "💊 Meds", dopamine: 5, energy: 10 },
+    { label: "📱 Phone", dopamine: 9, energy: -20 },
     { label: "🐈 Cat", dopamine: 100, energy: 100 },
     { label: "🎓 Diploma", dopamine: 50, energy: -10 },
-    { label: "📄 Homework", dopamine: -6, energy: -8 },
+    { label: "📄 Homework", dopamine: -38, energy: -40 },
     { label: "💬 Text", dopamine: 5, energy: -4 },
     { label: "💵 Money", dopamine: 30, energy: 0 },
     { label: "🎵 Music", dopamine: 20, energy: 8 },
     { label: "🪞 Mirror", dopamine: -999, energy: -999 },
-    { label: "📦 Package", dopamine: 10, energy: -6 },
+    { label: "📦 Package", dopamine: 9, energy: -6 },
     { label: "🙋‍♀️ Wave", dopamine: 6, energy: -1 },
-    { label: "🗣️ Chat", dopamine: 10, energy: -3 },
+    { label: "🗣️ Chat", dopamine: 10, energy: -5 },
     { label: "🤗 Hug", dopamine: 18, energy: -4 },
-    { label: "👥 Group", dopamine: 8, energy: -10 }
+    { label: "👥 Group", dopamine: 5, energy: -10 }
 ];
 
 function getRandomProduct() {
@@ -247,3 +247,5 @@ setInterval(() => increaseDopamine(-1), 6000);
 setInterval(() => {
     if (dopamineLevel > 60 && energyLevel < 100) increaseEnergy(1);
 }, 6000);
+
+
